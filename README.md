@@ -1,6 +1,8 @@
 # Hi there!
 
 My name is **Mykhailo**
+I'm a Full-stack & Mobile developer building React Native/Expo apps, TypeScript web apps, and GCP cloud setups
+Off the clock: making music, designing indie games, and tinkering with AI agents :)
 
 ## My certifications:
 
